@@ -6,6 +6,20 @@ A browser-based editor for [Kometa](https://kometa.wiki) overlay files and `conf
 
 This is an unofficial tool and is not affiliated with the Kometa team.
 
+## Screenshots
+
+**Overlay designer**
+
+![Overlay controls on the left, poster preview top right, YAML editor bottom right](docs/overlay-designer.png)
+
+**Kometa icon picker**
+
+![Grid of Kometa's default rating icons with category and search filters](docs/icon-picker.png)
+
+**config.yml designer**
+
+![Config controls, a summary of each library's files, and the config.yml editor](docs/config-designer.png)
+
 ## Overlay designer
 
 - Add text, backdrop, image and blur overlays
@@ -72,6 +86,7 @@ Then open http://localhost:8080.
 | `index.html` | The application |
 | `icons/` | Packed default overlay images and their index |
 | `vendor/` | js-yaml |
+| `docs/` | README screenshots |
 
 ## Feedback
 
